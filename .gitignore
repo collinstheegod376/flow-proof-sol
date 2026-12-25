@@ -1,0 +1,12 @@
+# Local FlowProof data directory (user's local SQLite DB, API keys, raw cache, reports)
+data/
+
+# Remotion motion video project & generated renders
+video/
+
+# Dependencies & build output
+node_modules/
+.next/
+out/
+.env*.local
+*.log
